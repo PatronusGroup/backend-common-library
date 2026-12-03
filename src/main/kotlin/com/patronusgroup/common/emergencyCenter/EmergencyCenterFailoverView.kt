@@ -5,7 +5,6 @@ data class EmergencyCenterFailoverView(
     val emergencyCenterName: EmergencyCenterEnum,
     val emergencyCenterStatus: String,
     val isDefault: Boolean,
-    var healthStatus: EmergencyCenterHealthStatus,
     val redirectedToEcc: String? = null,
     val customerCount: Int
 )
